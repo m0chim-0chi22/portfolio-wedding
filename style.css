@@ -1,0 +1,606 @@
+/* ページ全体 */
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    color: #333;
+    background-color: #F3EBDD;
+    font-family: "游ゴシック", sans-serif;
+}
+h3 {
+    font-family: "游明朝", serif;
+}
+.cta-btn {
+    text-align: center;
+    font-family: "游明朝", serif;
+    font-size: 11px;
+    display: inline-block;
+    width: 70px;
+    margin: 10px 0;
+    padding: 8px 15px;
+    background-color: #B89B72;
+    color: #333;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 7px;
+}
+/* ここまでページ全体 */
+
+/* ヘッダー */
+header {
+    padding: 15px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.logo img {
+    padding: 4px;
+    width: 70px;
+    display: block;
+}
+.logo p {
+    font-family: "游明朝", serif;
+    font-size: 0.8rem;
+    color: #333;
+    display: inline-block;
+}
+.hamburger {
+    display:block;
+}
+.nav {
+    display:none;
+    font-family: "游明朝", serif;
+}
+/* ヘッダーここまで */
+
+/* メインここから！ */
+
+/* FV　*/
+.fv {
+    background-image: url(images/fv.png);
+    background-size: cover;
+    background-position: center; 
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 30vh;  /* vhは画面基準,1vh=画面高さの1%,%だと親要素に対する割合 */
+    overflow: hidden;
+    position: relative;
+}
+.fv-text {
+    color: #4A3B32;
+    font-family: "游明朝", serif;
+    font-size: 1rem;
+    line-height: 2;
+    position: absolute;
+    top: 33%;
+    right: 3%;
+}
+.fv-movie {
+    display: none;
+}
+/* FVここまで */
+
+/* コンセプト */
+.concept {
+    background-color: #fafafa;
+    padding-bottom: 60px;
+}
+.concept h3 {
+    padding: 35px 0 10px 30px;
+    letter-spacing: 0.08em;
+}
+.concept-text {
+    width: 50%;
+    line-height: 1.8;
+    position: relative;
+    z-index: 2;
+    padding: 20px 20px 5px;
+}
+.concept-text p:last-child {
+    margin-top: 1.5em;
+}
+.concept-wrap {
+    display: flex;
+    align-items: center;
+}
+.concept-img {
+    width: 50%;
+    position: relative;
+    margin-left: -30px;
+}
+.concept-img img:nth-child(1) {
+    width: 80%;
+    border-radius: 7px;
+    position: relative;
+    top: -25px;
+    left: 10px;
+}
+.concept-img img:nth-child(2) {
+    width: 65%;
+    position: absolute;
+    right: 8px;
+    bottom: -40px;
+    border-radius: 7px;
+}
+.concept-img img:nth-child(3) {
+    display: none;
+}
+
+/* フォト */
+.photo {
+    text-align: center;
+    padding-bottom: 40px;
+}
+.photo h3 {
+    padding: 35px 0 10px 30px;
+    letter-spacing: 0.08em;
+}
+.photo p {
+    position: relative;
+    padding: 10px 30px;
+}
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+}
+.photo-gallery img {
+    border-radius: 7px;
+}
+.photo-gallery img:first-child {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+}
+.photo-gallery img:nth-child(2),
+.photo-gallery img:nth-child(3) {
+    width: calc((100% - 10px) / 2);
+}
+.photo-gallery img:nth-child(4) {
+    display: none;
+}
+
+/* レストラン */
+.restaurant {
+    text-align: center;
+    background-color: #fafafa;
+    padding-bottom: 20px;
+}
+.restaurant h3 {
+    padding: 35px 0 10px 30px;
+    letter-spacing: 0.08em;
+}
+.restaurant p {
+    position: relative;
+    padding: 5px 30px 40px 30px;
+}
+.loop {
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    padding-bottom: 20px;
+}
+.loop-track {
+    display: flex;
+    gap: 15px;
+    margin-right: 0;
+    animation: loop-move 28s linear infinite;
+    will-change: transform;
+}
+.loop-track img {
+    width: 240px;
+    height: 140px;
+    aspect-ratio: 1200 / 800; /* 元画像の比率（3:2）を維持 */
+    object-fit: cover;      /* 画像が歪まないように綺麗に収める */
+    border-radius: 7px;
+}
+@keyframes loop-move {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%); /* 1セット分（100%）左にスライドしたら最初に戻る */
+    }
+}
+
+/* ニュース */
+.news {
+    text-align: center;
+    padding-bottom: 30px;
+}
+.news h3 {
+    padding: 35px 0 10px 0;
+    letter-spacing: 0.08em;
+}
+.news-list {
+    text-align: left;
+    padding: 10px 40px 20px 40px;
+    list-style: none;
+    line-height: 1.8;
+    position: relative;
+}
+.news-list li {
+    border-bottom: 0.7px dashed #B89B72;
+    padding: 0.7rem 0;
+}
+.news-list a, .news-list a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* コンタクト */
+.contact {
+    text-align: center;
+    padding-bottom: 30px;
+    background-color: #fafafa;
+}
+.contact h3 {
+    padding: 35px 0 25px 0;
+    letter-spacing: 0.08em;
+}
+.contact p {
+    margin: 0;
+}
+.contact p {
+    margin-bottom: 12px;
+}
+.contact img {
+    display: none;
+}
+
+/* アクセス */
+.access {
+    text-align: center;
+    padding-bottom: 30px;
+}
+.access h3 {
+    padding: 35px 0 25px 0;
+    letter-spacing: 0.08em;
+}
+.map {
+    width: 75%;
+    max-width: 280px;
+    margin: 0 auto;
+    margin-bottom: 25px;
+}
+address {
+    font-style: normal;
+    line-height: 1.8;
+}
+address p:nth-child(2) {
+    margin-bottom: 10px;
+}
+
+/* フッター */
+footer {
+    background: #fafafa;
+    border-top: 1px solid #d8cdbb;
+    text-align: center;
+    padding-bottom: 30px;
+}
+.footer-logo-link {
+    display: inline-block;
+}
+.footer-logo {
+    padding: 18px;
+    width: 70px;
+    display: block;
+    margin: 0 auto;
+}
+.footer-nav1 {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 6px;
+}
+.footer-nav2 {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 6px;
+}
+.footer-nav a, .footer-nav a:visited {
+    color: inherit;
+    text-decoration: none;
+}
+.insta {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    color: inherit;
+    text-decoration: none;
+    margin: 15px auto;
+}
+.insta img {
+    width: 30px;
+    height: 30px
+}
+.copyright {
+    padding-top: 20px;
+    font-size: 0.8rem;
+}
+
+
+/* PC版 */
+@media screen and (min-width:768px) {
+    /* ページ全体 */
+    a:hover {
+        opacity: 0.8;
+    }
+    .cta-btn {
+        text-align: center;
+        font-family: "游明朝", serif;
+        font-size: 17px;
+        display: inline-block;
+        width: 120px;
+        margin: 30px 0;
+        padding: 8px 15px;
+        background-color: #B89B72;
+        color: #333;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 7px;
+    }
+    .cta-btn:hover {
+        opacity: 0.8;
+    }
+
+    /* ヘッダー */
+    .logo img {
+        padding: 5px 5px 5px 10px;
+        width: 100px;
+        display: block;
+    }
+    .nav {
+        display:block;
+    }
+    .nav ul {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        list-style: none;
+    }
+    .nav a {
+        text-decoration: none;
+        color: inherit;
+    }
+    .nav a:hover {
+        opacity: 0.8;
+    }
+    .hamburger {
+        display:none;
+    }
+    .nav ul {
+        margin: 30px 0;
+        padding: 0;
+        list-style-type: none;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    /* ヘッダーここまで */
+    
+    /* メイン */
+
+    /* FV */
+    .fv {
+        height: 70vh;
+        background-image: none;
+    }
+    .fv-text {
+        color: #fff;
+        font-size: 2rem;
+        font-weight: normal;
+        letter-spacing: 0.3rem;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        
+        
+        text-shadow: 0 2px 8px rgba(0,0,0,.35);
+    }
+    .fv-movie {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+
+    /* コンセプト */
+    .concept {
+        padding-bottom: 80px;
+    }
+    .concept h3 {
+        padding: 100px 0 10px 150px;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .concept-text {
+        padding: 10px 0 20px 150px;
+        font-size: 1.2rem;
+        line-height: 2.2;
+    }
+    .concept-img {
+        width: 60%;
+        position: relative;
+        padding: 0px 25px 30px 0;
+    }
+    .concept-img img:nth-child(1) {
+        width: 55%;
+        border-radius: 7px;
+        top: -120px;
+        left: 250px;
+    }
+    .concept-img img:nth-child(2) {
+        z-index: 2;
+        width: 48%;
+        top: 110px;
+        left: 230px;
+        border-radius: 7px;
+    }
+    .concept-img img:nth-child(3) {
+        display: block;
+        width: 55%;
+        bottom: 50px;
+        right: 400px;
+        position: absolute;
+        border-radius: 7px;
+    }
+
+    /* フォトウェディング */
+    .photo {
+        text-align: center;
+        padding-bottom: 40px;
+    }
+    .photo h3 {
+        padding: 60px 0 30px 0;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .photo p {
+        font-size: 1.2rem;
+        line-height: 2.2;
+    }
+    .photo-gallery {
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 20px;
+    }
+    .photo-gallery img,
+    .photo-gallery img:first-child,
+    .photo-gallery img:nth-child(2),
+    .photo-gallery img:nth-child(4) {
+        width: calc((100% - 40px) / 3);
+        border-radius: 7px;
+        object-fit: cover;
+    }
+    .photo-gallery img:nth-child(3) {
+        display: none;
+    }
+    .photo-gallery img:nth-child(4) {
+        display: block;
+    }
+
+    /* レストラン */
+    .restaurant {
+        text-align: center;
+        padding-bottom: 40px;
+    }
+    .restaurant h3 {
+        padding: 60px 0 30px 0;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .restaurant p {
+        font-size: 1.2rem;
+        line-height: 2.2;
+    }
+    .loop-track img {
+        width: 350px;
+        height: 230px;
+    }
+
+    /* ニュース */
+    .news h3 {
+        padding: 60px 0 20px 0;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .news-list {
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    .news-list li {
+        display: flex;
+        font-size: 17px;
+        gap: 2rem;
+        align-items: center;
+    }
+
+    /* コンタクト、アクセス */
+    .info {
+        margin-top: 40px;
+        display: flex;
+        justify-content: center;
+        align-items: stretch;
+        gap: 60px;
+        padding: 0 30px;
+    }
+    .contact {
+        width: 40%;
+        background-color: #fafafa;
+        border-radius: 7px;
+    }
+    .contact h3 {
+        padding: 50px 0 20px 0;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .contact p {
+        font-size: 1.1rem;
+        letter-spacing: 0.06rem;
+        line-height: 2.1;
+    }
+    .contact img {
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        margin: 10px auto 0;
+        border-radius: 7px;
+    }
+    .cta-btn {
+        margin: 5px 0;
+    }
+    .access {
+        width: 50%;
+        background-color: #fafafa;
+        border-radius: 7px;
+    }
+    .access h3 {
+        padding: 50px 0 20px 0;
+        font-size: 30px;
+        letter-spacing: 0.08em;
+    }
+    .map {
+        padding: 30px 0;
+    }
+    address {
+        font-size: 1.1rem;
+    }
+    address p:nth-child(2) {
+        margin-bottom: 25px;
+    }
+
+    /* フッター */
+    footer {
+        padding: 20px 0 25px 0;
+    }
+    .footer-logo {
+        width: 90px;
+        width: 90px;
+    }
+    .footer-nav {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+    }
+    .insta img {
+        width: 40px;
+        height: 40px
+    }
+    .insta :hover {
+        opacity: 0.8;
+    }
+    
+}
